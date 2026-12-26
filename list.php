@@ -4978,7 +4978,6 @@ return [
     'hdiscord.xyz',
     'hdkjdkaminidata.cfd',
     'headerprism.me',
-    'headstrong.de',
     'healingheartmission.org',
     'healthforwomen.info',
     'healxo.org',
