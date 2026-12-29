@@ -1,2 +1,15 @@
 # Enforce Unix newlines
 * text=lf
+
+# Keep development files out of the package Composer installs
+/.dockerignore export-ignore
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.php-cs-fixer.dist.php export-ignore
+/Makefile export-ignore
+/bin export-ignore
+/code-of-conduct.md export-ignore
+/phpcs.xml export-ignore
+/phpunit.xml export-ignore
+/tests export-ignore
